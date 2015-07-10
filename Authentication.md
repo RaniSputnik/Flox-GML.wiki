@@ -1,5 +1,3 @@
-# **[Authentication](https://github.com/RaniSputnik/Flox-GML/wiki)** #
-
 Flox always keeps track of the current player, there will always be a current player. When the game starts the last player on the current device is loaded, if there was no last player then a new guest is logged in. Although Flox provides a logout function, it simply logs out the current player and logs in a new guest right away.
 
 What follows are the functions that you can use in the GameMaker SDK, for more information about Authentication in Flox, check out the [official Flox documentation](https://www.flox.cc/docs/players).
