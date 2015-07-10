@@ -1,5 +1,3 @@
-# **[Configuration](https://github.com/RaniSputnik/Flox-GML/wiki)** #
-
 ### **Setup** ###
 
 ```
