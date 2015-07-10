@@ -1,5 +1,3 @@
-# **Flox-GML** #
-
 ### **Installation** ###
 
 Get the extension from the marketplace [here](https://marketplace.yoyogames.com/assets/574/flox-gm). Install it as though you would install any other extension. 
@@ -64,10 +62,10 @@ TODO add page about callbacks
 
 Links to the API topics are provided below;
 
-* [Configuration](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Configuration)
-* [Authentication](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Authentication)
-* [Analytics](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Analytics)
-* [Entities](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Entities)
-* [Queries](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Queries)
-* [Leaderboards](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Leaderboards)
-* [Constants & Utilities](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Constants%20and%20Utilities)
+* [Configuration](https://github.com/RaniSputnik/Flox-GML/wiki/Configuration)
+* [Authentication](https://github.com/RaniSputnik/Flox-GML/wiki/Authentication)
+* [Analytics]()
+* [Entities]()
+* [Queries]()
+* [Leaderboards]()
+* [Constants & Utilities]()
