@@ -1,12 +1,12 @@
 ### **Setup** ###
 
-```
+```gml
 flox_get() objFlox
 ```
 
 Gets the flox singleton so that you can adjust flox settings. You should not add a flox object to the room yourself, this will be done automatically for you. Settings that can be adjusted are the following;
 
-```
+```gml
 var flox = flox_get();
 // Whether or not to use https
 flox.secure = true; 
@@ -32,7 +32,7 @@ flox.prevent_persistent_data_save = false;
 
 ### **Initialize** ###
 
-```
+```gml
 flox_init(String gameID, String gameKey, String gameVersion) 
 ```
 
