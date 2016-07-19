@@ -64,7 +64,7 @@ Links to the API topics are provided below;
 
 * [Configuration](https://github.com/RaniSputnik/Flox-GML/wiki/Configuration)
 * [Authentication](https://github.com/RaniSputnik/Flox-GML/wiki/Authentication)
-* [Analytics]()
+* [Analytics](https://github.com/RaniSputnik/Flox-GML/wiki/Analytics)
 * [Entities]()
 * [Queries]()
 * [Leaderboards]()
