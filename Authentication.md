@@ -4,7 +4,7 @@ What follows are the functions that you can use in the GameMaker SDK, for more i
 
 ### **Current Player** ###
 
-```
+```gml
 flox_player_get() Entity
 ```
 
@@ -14,7 +14,7 @@ Gets the player who is currently logged in.
 
 ### **Login Key** ###
 
-```
+```gml
 flox_player_login_key(String key,
     Script(Entity player) onComplete,
     Script(String error, Real httpStatus) onError)
@@ -32,7 +32,7 @@ Log in a player with just a single 'key' string. The typical use-case of this au
 
 ### **Login Email** ###
 
-```
+```gml
 flox_player_login_email(String email,
     Script(Entity player) onComplete,
     Script(String error, Real httpStatus, Boolean confirmationMailSent) onError)
@@ -55,7 +55,7 @@ In case of an error, the HTTP status tells you if a confirmation mail was sent: 
 
 ### **Login Email Password** ###
 
-```
+```gml
 flox_player_login_email_password(String email, String password, Boolean loginOnly,
     Script(Entity player) onComplete,
     Script(String error, Real httpStatus, Boolean confirmationMailSent) onError)
@@ -82,7 +82,7 @@ If the player forgets the password, you can let him acquire a new one with the '
 
 ### **Reset Email Password** ###
 
-```
+```gml
 flox_player_reset_email_password(String email, 
         Script() onComplete,
         Script(String error, Real httpStatus) onError)
@@ -100,7 +100,7 @@ Causes the server to send a password-reset e-mail to the player's e-mail address
 
 ### **Logout** ###
 
-```
+```gml
 flox_player_logout()
 ```
 
