@@ -1,12 +1,13 @@
 Entities are objects that can be saved to the Flox database. You can use them represent anything! A game save, a new map, etc. You can set and get properties on entities, but make sure to save the Entity after modifications, otherwise the entity will not be updated on the server.
 
-Entities have a number of useful built in properties. The following properties are all READ ONLY.
+Entities have a number of useful built in properties.
 ```gml
+// The following properties are all READ ONLY.
 String fx_id: The unique id of the Entity.
 String fx_type: The type of Entity, used to group similar entities.
 String fx_created_at: The date the Entity was created.
 String fx_updated_at: The last date the Entity was updated on the server.
-The following properties can be modified at will.
+// The following properties can be modified at will.
 String fx_public_access: Can other players modify this entity
 String fx_owner_id: The id of the player that owns this entity.
 ```
@@ -70,27 +71,56 @@ Loads an entity of the given type with the specified id and calls back with the 
 * **onComplete** The script to call when the entity is loaded successfully.
 * **onError** The script to call if loading the entity fails.
 
+```gml
 flox_entity_refresh(Entity entity,
     Script(Entity entity, Boolean wasModified) onComplete,
     Script(String error, Real httpStatus) onError)
-Refreshes a given entity with the copy from the server, also includes whether or not the entity was modified. Be careful when refreshing, this action is destructive. If local changes haven't been saved to the server, they will be overwritten. Note the entity returned in onComplete is a copy and you should free the existing entity.
-Saving Entities
+```
+
+Refreshes a given entity with the copy from the server, also includes whether or not the entity was modified. Be careful when refreshing, this action is destructive. If local changes haven't been saved to the server, they will be overwritten. **Note** the entity returned in onComplete is a copy and you should free the existing entity.
+
+### **Saving Entities** ###
+
+```gml
 flox_entity_save(Entity entity, 
     Script(Entity entity) onComplete, 
     Script(String error, Real httpStatus) onError)
-Updates the server with the given entity. Note the entity returned in onComplete is a copy and you should free the existing entity.
+```
+
+Updates the server with the given entity. **Note** the entity returned in onComplete is a copy and you should free the existing entity.
+
+```gml
 flox_entity_save_queued(Entity entity)
+```
+
 Queues an entity to be saved to the Flox server. The server will be updated with changes to the entity the next time that the service is available.
-Destroying Entities
+
+### **Destroying Entities** ###
+
+```gml
 flox_entity_free(Entity entity)
+```
+
 Frees the memory used by an entity without destroying it on the server. You will not be able to use this entity anymore, do this when you are done with the entity. Note that the destroy functions call this method automatically.
+
+```gml
 flox_entity_destroy_type(String entityType, String entityId,
     Script() onComplete,
     Script(String error, Real httpStatus, Entity cachedEntity) onError)
+```
+
 Used to destroy an entity that you might not have a reference to by simply specifying an entity type and id.
+
+```gml
 flox_entity_destroy(Entity entity,
     Script() onComplete, 
     Script(String error, Real httpStatus, Entity cachedEntity) onError)
+```
+
 Destroys the given entity both freeing it locally and removing it from the server.
+
+```gml
 flox_entity_destroy_queued(Entity entity)
+```
+
 Queues an entity to be destroyed. The local copy of the entity is freed immediately, while the copy on the server will be destroyed when the service is next available.
