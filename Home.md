@@ -2,7 +2,7 @@
 
 Get the extension from the marketplace [here](https://marketplace.yoyogames.com/assets/574/flox-gm). Install it as though you would install any other extension. 
 
-Alternatively you can get the library for free from the [downloads page](https://bitbucket.org/RaniSputnik/flox-gml/downloads). Examples are not included in the library but can also be accessed through the [downloads page](https://bitbucket.org/RaniSputnik/flox-gml/downloads).
+Alternatively you can download the library for free from the [latest release page](https://github.com/RaniSputnik/Flox-GML/releases/latest). Examples are not included in the library but can also be accessed through the [release page](https://github.com/RaniSputnik/Flox-GML/releases/latest).
 
 ***
 
