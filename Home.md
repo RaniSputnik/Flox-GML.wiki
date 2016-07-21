@@ -67,5 +67,5 @@ Links to the API topics are provided below;
 * [Analytics](https://github.com/RaniSputnik/Flox-GML/wiki/Analytics)
 * [Entities](https://github.com/RaniSputnik/Flox-GML/wiki/Entities)
 * [Queries](https://github.com/RaniSputnik/Flox-GML/wiki/Queries)
-* [Leaderboards]()
-* [Constants & Utilities]()
+* [Leaderboards](https://github.com/RaniSputnik/Flox-GML/wiki/Leaderboards)
+* [Constants & Utilities](https://github.com/RaniSputnik/Flox-GML/wiki/Constants-&-Utilities)
