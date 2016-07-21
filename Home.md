@@ -9,7 +9,7 @@ Alternatively you can download the library for free from the [latest release pag
 ### **Understanding Docs** ###
 
 Below are links to all the functionality exposed by the Flox library. Scripts are documented as follows
-```
+```gml
 script_name(Type argument_name, Type argument_name) // A function with two arguments
 ```
 The Types correspond to the following values
@@ -22,27 +22,27 @@ The Types correspond to the following values
 * objExample - an instance of objExample
 
 In the case where multiple types are supported, they are listed with an | symbol, eg:
-```
+```gml
 example_script(Real | String a_value)
 ```
 If any number of arguments can be provided for a given parameter, a ... will precede the parameter name, eg:
-```
+```gml
 example_script(Real ...multiple_args)
 ```
 If a function returns a value, another type will be appended to the end of the function, eg:
-```
+```gml
 example_script(Real arg) String
 ```
 Asynchronous functions will require that you pass callback scripts to your functions. this will be documented as follows:
-```
+```gml
 example_script(Script(Real wasSuccessful, String error) onComplete)
 ```
 In the above example, example_script takes a single argument (onComplete). This argument is a script that will have two values passed (wasSuccessful and error). You would use this function as follows.
-```
+```gml
 example_script(scrOnComplete)
 ```
 Then you would create a script called **scrOnComplete** like so;
-```
+```gml
 /// scrOnComplete( wasSuccessful, error)
 var wasSuccessful = argument0;
 var error = argument1;
