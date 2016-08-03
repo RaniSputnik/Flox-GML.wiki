@@ -15,18 +15,18 @@ flox.secure = true;
 flox.logLevel = fx_log_none | fx_log_error | fx_log_warn |
                 fx_log_debug | fx_log_verbose | fx_log_silly; 
 // Whether or not to report analytics to the server
-flox.report_analytics = true; 
+flox.reportAnalytics = true; 
 // Used to force all requests to fail (useful for testing)
-flox.force_service_failure = false; 
+flox.forceServiceFailure = false; 
 // Used to prevent loading of data
-flox.prevent_persistent_data_load = false;
+flox.preventPersistentDataLoad = false;
 // Used to prevent saving of data
-flox.prevent_persistent_data_save = false; 
+flox.preventPersistentDataSave = false; 
 ```
 
 **flox.secure** is exposed for people still using older versions of GameMaker : Studio that do not support https requests, or for developers wishing to [support older versions of Android](https://bitbucket.org/RaniSputnik/flox-gml/wiki/Attempting%20Secure%20Request%20on%20Android%20Version%20%3C%203.0). Setting this property to false is not recommended for production builds.
 
-**flox.prevent_persistent_data_load / save** should be used if something goes seriously wrong. Flox persists data across sessions, and often when you are developing errors happen that cause code to stop in unexpected places. Most of the time Flox will be able to handle this itself, but sometimes these errors can cause flox to save data in an invalid state. If you are finding you are getting a recurring error, this could be the cause and you should set **prevent_persistent_data_load** to true so that a fresh version of the game is started.
+**flox.preventPersistentDataLoad / Save** should be used if something goes seriously wrong. Flox persists data across sessions, and often when you are developing errors happen that cause code to stop in unexpected places. Most of the time Flox will be able to handle this itself, but sometimes these errors can cause flox to save data in an invalid state. If you are finding you are getting a recurring error, this could be the cause and you should set **prevent_persistent_data_load** to true so that a fresh version of the game is started.
 
 ***
 
