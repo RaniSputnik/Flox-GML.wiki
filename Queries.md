@@ -75,4 +75,6 @@ Call once the query has completed configuration to execute the query, the functi
 flox_query_ids_only()
 ```
 
-When a query is run, a list of entity ids are returned then each entity is loaded from the server (or fetched from the cache), one by one. This is fine for smaller queries but if you want a quick response, you may want to be smarter about the way the resulting entities are loaded. In this case, you can query "ids only" to ensure that the results are returned as soon as the query is completed. _**Note:** The resulting list of entities will instead be a list of entity ids._
+When a query is run, a list of entity ids are returned then each entity is loaded from the server (or fetched from the cache), one by one. This is fine for smaller queries but if you want a quick response, you may want to be smarter about the way the resulting entities are loaded. In this case, you can query "ids only" to ensure that the results are returned as soon as the query is completed. 
+
+_**Note:** The resulting list of entities will instead be a list of entity ids._
