@@ -52,9 +52,7 @@ if (wasSuccessful) {
     show_message( error );
 }
 ```
-For more information, read the section on callbacks;
-
-TODO add page about callbacks
+For more information, [read the section on callbacks](https://github.com/RaniSputnik/Flox-GML/wiki/Callbacks);
 
 ***
 
