@@ -31,6 +31,14 @@ flox_flush_local_data()
 
 Persists all flox data to disk. You usually won't need to do this, it is called automatically, but it is exposed in case you wish to use it in development.
 
+### **Get Current Time** 
+
+```gml
+flox_get_time(Script(Real datetime) onComplete, Script(String error, Real httpStatus) onError)
+```
+
+Retrieves the current time from the Flox server. If the request is successful, returns a UTC datetime. If the request fails, the ```onError``` script will be called with an error message and http status.
+
 ### **Entities** ###
 
 The following constants can be used to access built in entity properties;
