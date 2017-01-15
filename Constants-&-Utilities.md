@@ -100,7 +100,9 @@ http_method_get = 'GET';
 http_method_post = 'POST';
 http_method_put = 'PUT';
 http_method_delete = 'DELETE';
+```
 And the following status constants;
+```
 http_status_unknown = 0;
 http_status_ok = 200;
 http_status_accepted = 202;
